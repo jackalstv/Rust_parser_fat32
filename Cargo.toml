@@ -1,0 +1,20 @@
+[package]
+name = "tp1"
+version = "0.1.0"
+edition = "2021"
+repository = "https://github.com/jackalstv/Rust_parser_fat32"
+
+[lib]
+name = "tp1_fat32"
+path = "src/lib.rs"
+
+[[bin]]
+name = "TP1"
+path = "src/main.rs"
+
+[dependencies]
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"

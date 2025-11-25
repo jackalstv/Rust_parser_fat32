@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["calculate_cluster_offset","calculate_cluster_size","calculate_data_offset","calculate_disk_size","calculate_fat_entry_offset","calculate_fat_offset","initialize_fat32","parse_directory_entry"],"struct":["DirectoryEntry","FAT16","FAT32","HeadBootSector"]};
